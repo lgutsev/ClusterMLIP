@@ -5,7 +5,7 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --time=12:00:00
 #SBATCH --partition=single
-#SBATCH --account=loni_perovsk27
+#SBATCH --account=loni_pvdefect0
 #SBATCH --output=spin_audit-%j.out
 #SBATCH --error=spin_audit-%j.err
 set -euo pipefail

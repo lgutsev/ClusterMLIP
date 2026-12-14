@@ -5,7 +5,7 @@
 #SBATCH --cpus-per-task=2
 #SBATCH --time=02:00:00
 #SBATCH --partition=single
-#SBATCH --account=loni_perovsk27
+#SBATCH --account=loni_pvdefect0
 #SBATCH --output=%x-%j.out
 #SBATCH --error=%x-%j.err
 # Read-only route check of a Gaussian campaign: audit-routes into REPORT_DIR,

@@ -130,7 +130,7 @@ parses each ZIP's files across `N` worker processes, same as `analyze`.
 
 A folder of many/large deliveries can take hours to parse --
 `scripts/run_inventory_slurm.sh` is a ready-to-submit single-node sbatch
-script (16 CPUs, 8-hour default, LONI `checkpt`/`loni_perovsk27` defaults,
+script (16 CPUs, 8-hour default, LONI `checkpt`/`loni_pvdefect0` defaults,
 both overridable on the `sbatch` command line without editing the file):
 `cd` into the folder of ZIPs, then `sbatch
 /path/to/scripts/run_inventory_slurm.sh`. `literature-gap` is deliberately
@@ -282,7 +282,7 @@ cluster-mlip extract-slurm FenOm_Warehouse2.zip \
   -o campaigns/FenOm_Warehouse2/extracted \
   --time 12:00:00 \
   --partition single \
-  --account loni_perovsk27 \
+  --account loni_pvdefect0 \
   --submit
 ```
 
@@ -412,7 +412,7 @@ cluster-mlip prepare-slurm gaussian_jobs \
   --cpus-per-job 16 \
   --time 72:00:00 \
   --partition checkpt \
-  --account loni_perovsk27 \
+  --account loni_pvdefect0 \
   --gaussian-module gaussian/g16-c01
 ```
 
@@ -439,7 +439,7 @@ cluster-mlip prepare-slurm gaussian_spin_qb3_g09_v1 \
   --cpus-per-job 12 \
   --time 48:00:00 \
   --partition workq \
-  --account loni_perovsk27 \
+  --account loni_pvdefect0 \
   --gaussian-module 'mvapich2 gaussian/g09-d01' \
   --gaussian-command g09 \
   --job-name W2_g09_qb3 \
@@ -480,7 +480,7 @@ cluster-mlip campaign-status gaussian_jobs --audit --start 1 --end 130 --sbatch
 ```
 
 The default audit allocation is four hours on `single` using account
-`loni_perovsk27`; the generated script and scheduler logs are retained in the
+`loni_pvdefect0`; the generated script and scheduler logs are retained in the
 report directory.
 
 This refreshes `gaussian_jobs/progress.csv` and

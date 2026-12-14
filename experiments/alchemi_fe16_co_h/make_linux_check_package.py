@@ -34,7 +34,7 @@ ENV_DEFAULT = "/project/lgutsev/env/alchemi_check"
 
 SETUP = r"""#!/bin/bash
 #SBATCH --job-name=alchemi-env
-#SBATCH --account=loni_perovsk27
+#SBATCH --account=loni_pvdefect0
 #SBATCH --partition=gpu2
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
@@ -62,7 +62,7 @@ CONDA=$(command -v mamba || command -v conda) || { echo "no mamba/conda on PATH"
 
 SLURM = r"""#!/bin/bash
 #SBATCH --job-name=alchemi-linux-check
-#SBATCH --account=loni_perovsk27
+#SBATCH --account=loni_pvdefect0
 #SBATCH --partition=__PARTITION__
 #SBATCH --nodes=1
 #SBATCH --ntasks=1

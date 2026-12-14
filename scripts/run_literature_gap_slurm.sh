@@ -5,7 +5,7 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --time=02:00:00
 #SBATCH --partition=single
-#SBATCH --account=loni_perovsk27
+#SBATCH --account=loni_pvdefect0
 #SBATCH --output=literature_gap-%j.stdout
 #SBATCH --error=literature_gap-%j.stderr
 set -euo pipefail

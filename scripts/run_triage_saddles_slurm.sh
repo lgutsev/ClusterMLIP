@@ -5,7 +5,7 @@
 #SBATCH --cpus-per-task=2
 #SBATCH --time=01:00:00
 #SBATCH --partition=single
-#SBATCH --account=loni_perovsk27
+#SBATCH --account=loni_pvdefect0
 #SBATCH --output=%x-%j.out
 #SBATCH --error=%x-%j.err
 # Read-only: classify every started saddle (TS) job in a campaign and
