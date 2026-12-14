@@ -43,7 +43,7 @@ For a new QB3 campaign, an example allocation is four Gaussian jobs per node,
 ```bash
 cluster-mlip prepare-slurm campaigns/FenOm_Warehouse2/gaussian_spin_qb3_g09_v1 \
   --jobs-per-batch 30 --concurrent-jobs 4 --cpus-per-job 12 \
-  --partition workq --time 48:00:00 --account loni_perovsk27 \
+  --partition workq --time 48:00:00 --account loni_pvdefect0 \
   --gaussian-command g09 --gaussian-module 'mvapich2 gaussian/g09-d01' \
   --job-name W2_g09 --scratch-root '/work/$USER/g09-scr'
 ```
@@ -144,7 +144,7 @@ node's process-duration policy cannot kill it:
 cluster-mlip campaign-status "$W2" --audit --start 1 --end 130 --sbatch
 ```
 
-This requests one CPU for four hours on `single` under `loni_perovsk27` and
+This requests one CPU for four hours on `single` under `loni_pvdefect0` and
 writes both the generated sbatch file and `campaign-status-JOBID.stdout` /
 `.stderr` under `monitoring/`. Override those defaults with `--sbatch-time`,
 `--sbatch-partition`, and `--sbatch-account` when needed. The submitted script

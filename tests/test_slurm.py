@@ -117,7 +117,7 @@ class SlurmPreparationTests(unittest.TestCase):
                 os.environ.clear()
                 os.environ.update(old_environment)
             text = script.read_text(encoding="utf-8")
-            self.assertIn("#SBATCH --account=loni_perovsk27", text)
+            self.assertIn("#SBATCH --account=loni_pvdefect0", text)
             self.assertIn("#SBATCH --partition=single", text)
             self.assertIn("#SBATCH --time=12:00:00", text)
             self.assertIn("campaign-status", text)

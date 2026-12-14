@@ -93,7 +93,7 @@ class VaspSettings:
 @dataclass(frozen=True)
 class VaspSlurmConfig:
     partition: str = "checkpt"
-    account: str = "loni_perovsk27"
+    account: str = "loni_pvdefect0"
     nodes: int = 1
     ntasks_per_node: int = 48
     time_limit: str = "24:00:00"

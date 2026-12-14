@@ -25,7 +25,7 @@ class SlurmConfig:
     cpus_per_job: int = 16
     time_limit: str = "72:00:00"
     partition: str = "checkpt"
-    account: str = "loni_perovsk27"
+    account: str = "loni_pvdefect0"
     gaussian_module: str = "gaussian/g16-c01"
     gaussian_command: str = "g16"
     job_name: str = "cluster_mlip_g16"
@@ -48,7 +48,7 @@ class SlurmPlan(TypedDict):
 class ExtractSlurmConfig:
     time_limit: str = "12:00:00"
     partition: str = "single"
-    account: str = "loni_perovsk27"
+    account: str = "loni_pvdefect0"
     gaussian_module: str = "gaussian/g16-c01"
     job_name: str = "cluster_mlip_extract"
     cluster_mlip_command: str = "cluster-mlip"
@@ -69,7 +69,7 @@ class ExtractSlurmPlan(TypedDict):
 class CampaignStatusSlurmConfig:
     time_limit: str = "04:00:00"
     partition: str = "single"
-    account: str = "loni_perovsk27"
+    account: str = "loni_pvdefect0"
     job_name: str = "cluster_mlip_audit"
 
 

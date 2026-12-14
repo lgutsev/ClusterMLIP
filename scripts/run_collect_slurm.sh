@@ -6,7 +6,7 @@
 #SBATCH --mem=16G
 #SBATCH --time=12:00:00
 #SBATCH --partition=single
-#SBATCH --account=loni_perovsk27
+#SBATCH --account=loni_pvdefect0
 #SBATCH --output=%x-%j.out
 #SBATCH --error=%x-%j.err
 # Read-only on the campaign: parse its Gaussian logs into the extxyz dataset.

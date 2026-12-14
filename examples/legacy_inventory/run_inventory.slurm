@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=cluster-legacy-inventory
-#SBATCH --account=loni_perovsk27
+#SBATCH --account=loni_pvdefect0
 #SBATCH --partition=single
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1

@@ -1910,7 +1910,7 @@ def build_parser() -> argparse.ArgumentParser:
     extract_slurm.add_argument("--types", nargs="+", help="keep selected config_type values")
     extract_slurm.add_argument("--time", default="12:00:00")
     extract_slurm.add_argument("--partition", default="single")
-    extract_slurm.add_argument("--account", default="loni_perovsk27")
+    extract_slurm.add_argument("--account", default="loni_pvdefect0")
     extract_slurm.add_argument("--gaussian-module", default="gaussian/g16-c01")
     extract_slurm.add_argument("--job-name", default="cluster_mlip_extract")
     extract_slurm.add_argument(
@@ -1999,7 +1999,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     prepare_slurm.add_argument("--time", default="72:00:00")
     prepare_slurm.add_argument("--partition", default="checkpt")
-    prepare_slurm.add_argument("--account", default="loni_perovsk27")
+    prepare_slurm.add_argument("--account", default="loni_pvdefect0")
     prepare_slurm.add_argument(
         "--gaussian-module",
         default="gaussian/g16-c01",
@@ -2042,7 +2042,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     campaign_status.add_argument("--sbatch-time", default="04:00:00", help="wall time for --sbatch")
     campaign_status.add_argument("--sbatch-partition", default="single", help="partition for --sbatch")
-    campaign_status.add_argument("--sbatch-account", default="loni_perovsk27", help="account for --sbatch")
+    campaign_status.add_argument("--sbatch-account", default="loni_pvdefect0", help="account for --sbatch")
     campaign_status.add_argument("--sbatch-job-name", default="cluster_mlip_audit", help="job name for --sbatch")
     campaign_status.set_defaults(func=command_campaign_status)
 
@@ -2667,7 +2667,7 @@ def build_parser() -> argparse.ArgumentParser:
     vasp_prepare.add_argument("--potcar", action="append", metavar="EL=NAME", help="PAW dataset override, repeatable")
     vasp_prepare.add_argument("--incar", action="append", metavar="TAG=VALUE", help="extra/overriding INCAR tag, repeatable")
     vasp_prepare.add_argument("--partition", default="checkpt")
-    vasp_prepare.add_argument("--account", default="loni_perovsk27")
+    vasp_prepare.add_argument("--account", default="loni_pvdefect0")
     vasp_prepare.add_argument("--nodes", type=int, default=1)
     vasp_prepare.add_argument("--ntasks-per-node", type=int, default=48)
     vasp_prepare.add_argument("--time", default="24:00:00")

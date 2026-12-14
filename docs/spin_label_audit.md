@@ -55,7 +55,7 @@ use each frame's recorded `collection_campaign`. Raw verification requires both
 that output path and `force_frame_index`; it reports missing provenance instead
 of guessing a file by basename. Logs are only read. No SSH/API access is involved.
 
-Default resources: `single`, one CPU, 12 hours, account `loni_perovsk27`.
+Default resources: `single`, one CPU, 12 hours, account `loni_pvdefect0`.
 Override with normal `sbatch` flags. Override `CLUSTER_MLIP_REPO` if submitting
 from another directory. `CLUSTER_MLIP_PYTHON` defaults to the existing
 `lgutsev_dev` Python; the script checks numpy before doing the audit and does not
