@@ -20,11 +20,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----------------------------------------------------------------------------
-
-This MIT license covers the NAMD Launcher orchestration code under `src/` and
-`tests/` only. Third-party scientific code redistributed under `third_party/`
-retains its own authors and license terms; see `third_party/*/PROVENANCE.md`
-and `third_party/*/LICENSES.md`. In particular
-`third_party/ca_nac/mod_hungarian.py` is distributed under the GNU General
-Public License v2.0 or later.
